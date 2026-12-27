@@ -1,0 +1,6 @@
+.actions { display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 30px; }
+.highlights {display:flex;flex-wrap:wrap;gap:8px;}
+.highlights span {background:#eef5fc;color:#24516d;border-radius:999px;padding:9px 13px;font-size:13px;font-weight:700;}
+.portraitWrap {background:#e5f2f5;border-radius:28px;padding:28px;text-align:center;box-shadow:0 20px 50px rgba(24,49,76,.08);}
+.portrait {width:100%;height:auto;}
+.imageNote {font-size:12px;color:#64748b;margin-top:10px;}
